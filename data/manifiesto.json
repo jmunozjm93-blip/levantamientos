@@ -116,16 +116,16 @@
   },
   "hites": {
    "nombre": "Hites",
-   "subido": "2026-11-24T14:03:02.137Z",
+   "subido": "2026-12-10T15:01:00.447Z",
    "skus": 108,
-   "uds": 9838,
+   "uds": 10237,
    "tiendas": 29,
    "hojas": [
     {
      "depto": "Accesorios, Calzado, Ropa",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
      "modelos": 108,
-     "uds": 9838
+     "uds": 10237
     }
    ]
   },
@@ -151,7 +151,7 @@
    ]
   }
  },
- "actualizado": "2026-12-10T15:00:54.516Z",
+ "actualizado": "2026-12-10T15:01:00.447Z",
  "imagenes": {
   "subido": "2026-09-15T21:21:28.352Z",
   "modelos": 45486
