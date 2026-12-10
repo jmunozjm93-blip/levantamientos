@@ -2,34 +2,34 @@
  "clientes": {
   "falabella": {
    "nombre": "Falabella",
-   "subido": "2026-11-24T14:02:56.672Z",
-   "skus": 352,
-   "uds": 22690,
+   "subido": "2026-12-10T15:00:54.516Z",
+   "skus": 453,
+   "uds": 28036,
    "tiendas": 46,
    "hojas": [
     {
      "depto": "Kids",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 16,
-     "uds": 244
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 122,
+     "uds": 6787
     },
     {
      "depto": "Deporte mujer",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
      "modelos": 66,
-     "uds": 6121
+     "uds": 5899
     },
     {
      "depto": "Deporte hombre",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 184,
-     "uds": 8123
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 181,
+     "uds": 7527
     },
     {
      "depto": "Calzado mujer",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 86,
-     "uds": 8202
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 84,
+     "uds": 7823
     }
    ]
   },
@@ -151,7 +151,7 @@
    ]
   }
  },
- "actualizado": "2026-11-24T14:03:22.036Z",
+ "actualizado": "2026-12-10T15:00:54.516Z",
  "imagenes": {
   "subido": "2026-09-15T21:21:28.352Z",
   "modelos": 45486
