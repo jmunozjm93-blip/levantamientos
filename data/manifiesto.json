@@ -101,16 +101,16 @@
   },
   "lapolar": {
    "nombre": "La Polar",
-   "subido": "2026-11-24T14:03:07.040Z",
-   "skus": 101,
-   "uds": 25278,
+   "subido": "2026-12-10T15:01:06.304Z",
+   "skus": 98,
+   "uds": 23734,
    "tiendas": 41,
    "hojas": [
     {
      "depto": "Accesorios, Calzado, Ropa",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 101,
-     "uds": 25278
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 98,
+     "uds": 23734
     }
    ]
   },
@@ -151,7 +151,7 @@
    ]
   }
  },
- "actualizado": "2026-12-10T15:01:00.447Z",
+ "actualizado": "2026-12-10T15:01:06.304Z",
  "imagenes": {
   "subido": "2026-09-15T21:21:28.352Z",
   "modelos": 45486
