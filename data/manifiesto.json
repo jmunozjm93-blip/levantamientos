@@ -68,34 +68,34 @@
   },
   "ripley": {
    "nombre": "Ripley",
-   "subido": "2026-11-24T14:03:17.159Z",
-   "skus": 364,
-   "uds": 43879,
+   "subido": "2026-12-10T15:01:18.419Z",
+   "skus": 386,
+   "uds": 43231,
    "tiendas": 44,
    "hojas": [
     {
      "depto": "Deporte",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 68,
-     "uds": 13043
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 96,
+     "uds": 12684
     },
     {
      "depto": "Calzado mujer",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
      "modelos": 72,
-     "uds": 5499
+     "uds": 5199
     },
     {
      "depto": "Juvenil",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 130,
-     "uds": 17953
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 127,
+     "uds": 18110
     },
     {
      "depto": "Kids",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 94,
-     "uds": 7384
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 91,
+     "uds": 7238
     }
    ]
   },
@@ -151,7 +151,7 @@
    ]
   }
  },
- "actualizado": "2026-12-10T15:01:13.223Z",
+ "actualizado": "2026-12-10T15:01:18.419Z",
  "imagenes": {
   "subido": "2026-09-15T21:21:28.352Z",
   "modelos": 45486
