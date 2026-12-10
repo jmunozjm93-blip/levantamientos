@@ -181,7 +181,13 @@ el('btnToken').onclick = async () => {
     catch (e) { if (/GitHub 403/.test(e.message)) throw new Error(`El token no tiene acceso de escritura a ${OWNER}/${REPO}. Edítalo en GitHub: en "Repository access" agrega el repositorio ${REPO} y en Permissions → Contents deja "Read and write".`); throw e; }
     el('tokenSt').className = 'st ok'; el('tokenSt').textContent = `✓ Conectado a ${r.full_name} con permiso de escritura`;
     cargarEstado();
-  } catch (e) { el('tokenSt').className = 'st bad'; el('tokenSt').textContent = '✗ ' + e.message; }
+  } catch (e) {
+    // 401 = el token no existe, venció o está mal pegado; no sirve revisar permisos, hay que crear otro
+    const ayuda = /GitHub 401/.test(e.message)
+      ? '\n\nEse token ya no existe o venció. Crea uno nuevo en GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → "Generate new token": elige el repositorio ' + REPO + ', en Permissions → Contents pon "Read and write", y pega aquí el texto que empieza con github_pat_ (se muestra una sola vez).'
+      : '';
+    el('tokenSt').className = 'st bad'; el('tokenSt').style.whiteSpace = 'pre-wrap'; el('tokenSt').textContent = '✗ ' + e.message + ayuda;
+  }
 };
 
 // ---------- estado ----------
