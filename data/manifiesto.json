@@ -35,34 +35,34 @@
   },
   "paris": {
    "nombre": "Paris",
-   "subido": "2026-11-24T14:03:12.312Z",
-   "skus": 692,
-   "uds": 80790,
+   "subido": "2026-12-10T15:01:13.223Z",
+   "skus": 715,
+   "uds": 83824,
    "tiendas": 50,
    "hojas": [
     {
      "depto": "Calzado mujer",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 93,
-     "uds": 8144
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 92,
+     "uds": 8525
     },
     {
      "depto": "Deporte",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 262,
-     "uds": 34461
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 265,
+     "uds": 33782
     },
     {
      "depto": "Juvenil",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 201,
-     "uds": 26122
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 220,
+     "uds": 29658
     },
     {
      "depto": "Kids",
-     "semana": "2026-W47 | 16-nov. al 22-nov.",
-     "modelos": 136,
-     "uds": 12063
+     "semana": "2026-W49 | 30-nov. al 06-dic.",
+     "modelos": 138,
+     "uds": 11859
     }
    ]
   },
@@ -151,7 +151,7 @@
    ]
   }
  },
- "actualizado": "2026-12-10T15:01:06.304Z",
+ "actualizado": "2026-12-10T15:01:13.223Z",
  "imagenes": {
   "subido": "2026-09-15T21:21:28.352Z",
   "modelos": 45486
