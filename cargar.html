@@ -59,11 +59,11 @@
       <button id="btnToken">Guardar y probar</button>
     </div>
     <div class="st" id="tokenSt">Repositorio: <code id="repoName"></code></div>
-    <details style="margin-top:10px">
+    <details id="ayudaToken" style="margin-top:10px">
       <summary>¿Cómo creo el token?</summary>
       <ol class="small">
-        <li>Entra a <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a></li>
-        <li><b>Token name:</b> <code>cargar levantamientos</code> · <b>Expiration:</b> 1 año (o "No expiration")</li>
+        <li>Entra a <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> (si te manda al inicio de GitHub, inicia sesión y vuelve a abrir el enlace)</li>
+        <li><b>Token name:</b> <code>cargar levantamientos</code> · <b>Expiration:</b> <b>"No expiration"</b>, y si no aparece, la fecha más lejana que te deje. Esto es lo que evita que el token se caiga cada tanto.</li>
         <li><b>Repository access:</b> "Only select repositories" → elige <code>levantamientos</code></li>
         <li><b>Permissions → Repository permissions → Contents:</b> <b>Read and write</b> (nada más)</li>
         <li>Generate token → cópialo y pégalo arriba. Queda guardado solo en este navegador.</li>
@@ -182,11 +182,19 @@ el('btnToken').onclick = async () => {
     el('tokenSt').className = 'st ok'; el('tokenSt').textContent = `✓ Conectado a ${r.full_name} con permiso de escritura`;
     cargarEstado();
   } catch (e) {
-    // 401 = el token no existe, venció o está mal pegado; no sirve revisar permisos, hay que crear otro
-    const ayuda = /GitHub 401/.test(e.message)
-      ? '\n\nEse token ya no existe o venció. Crea uno nuevo en GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → "Generate new token": elige el repositorio ' + REPO + ', en Permissions → Contents pon "Read and write", y pega aquí el texto que empieza con github_pat_ (se muestra una sola vez).'
-      : '';
-    el('tokenSt').className = 'st bad'; el('tokenSt').style.whiteSpace = 'pre-wrap'; el('tokenSt').textContent = '✗ ' + e.message + ayuda;
+    // 401 = el token no existe, venció o está mal pegado; no sirve revisar permisos, hay que crear otro.
+    // Se abre solo el instructivo y se deja el enlace a mano: lo que más cuesta es encontrar la pantalla.
+    el('tokenSt').className = 'st bad'; el('tokenSt').style.whiteSpace = 'pre-wrap';
+    el('tokenSt').textContent = '✗ ' + e.message;
+    if (/GitHub 401/.test(e.message)) {
+      el('tokenSt').textContent += '\n\nEl token venció o fue borrado. Hay que crear otro: es gratis y toma un minuto. Al crearlo, en Expiration elige "No expiration" para no repetir esto cada mes.\n';
+      const a = document.createElement('a');
+      a.href = 'https://github.com/settings/personal-access-tokens/new';
+      a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = 'Abrir la pantalla de GitHub para crear el token →';
+      el('tokenSt').appendChild(a);
+      const d = document.getElementById('ayudaToken'); if (d) d.open = true;
+    }
   }
 };
 
