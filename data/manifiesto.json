@@ -131,27 +131,27 @@
   },
   "steve": {
    "nombre": "Steve Madden",
-   "subido": "2026-12-10T15:01:23.744Z",
-   "skus": 319,
-   "uds": 13301,
+   "subido": "2026-12-29T19:48:28.925Z",
+   "skus": 343,
+   "uds": 12561,
    "tiendas": 50,
    "hojas": [
     {
      "depto": "Calzado mujer",
-     "semana": "2026-W49 | 30-nov. al 06-dic.",
-     "modelos": 167,
-     "uds": 11704
+     "semana": "2026-W52 | 21-dic. al 27-dic.",
+     "modelos": 163,
+     "uds": 10361
     },
     {
      "depto": "Accesorios",
-     "semana": "2026-W49 | 30-nov. al 06-dic.",
-     "modelos": 152,
-     "uds": 1597
+     "semana": "2026-W52 | 21-dic. al 27-dic.",
+     "modelos": 180,
+     "uds": 2200
     }
    ]
   }
  },
- "actualizado": "2026-12-29T19:48:23.814Z",
+ "actualizado": "2026-12-29T19:48:28.925Z",
  "imagenes": {
   "subido": "2026-09-15T21:21:28.352Z",
   "modelos": 45486
